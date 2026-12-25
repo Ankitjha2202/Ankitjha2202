@@ -14,7 +14,7 @@ Building intelligent systems that move beyond prototypes into production.
 
 ## 🚀 About Me
 
-I'm a **Lead ML Engineer** interested in the engineering behind intelligent systems — from model architectures and retrieval pipelines to scalable AI infrastructure.
+I'm a **Lead AI Engineer** interested in the engineering behind intelligent systems — from model architectures and retrieval pipelines to scalable AI infrastructure.
 
 I enjoy understanding how things work under the hood, designing system architectures, and solving the challenges involved in taking AI applications from experimentation to production.
 
