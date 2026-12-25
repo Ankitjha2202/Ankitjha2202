@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Ankit Jha
 
-### Lead ML Engineer | Production AI Systems | GenAI | RAG | Agentic AI
+### Lead AI Engineer | Production AI Systems | GenAI | RAG | Agentic AI
 
 Building intelligent systems that move beyond prototypes into production.
 
